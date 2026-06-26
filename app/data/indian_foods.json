@@ -1,0 +1,4025 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "total_items": 202,
+    "note": "Nutritional values per 100g unless noted. Home-cooked estimates. Sources: NIN India, USDA, IFCT 2017.",
+    "fields": [
+      "calories (kcal)",
+      "protein_g",
+      "carbs_g",
+      "fat_g",
+      "fiber_g",
+      "sodium_mg"
+    ]
+  },
+  "foods": [
+    {
+      "id": "rice_001",
+      "name": "steamed basmati rice",
+      "aliases": [
+        "basmati rice",
+        "white rice",
+        "plain rice",
+        "chawal"
+      ],
+      "category": "rice",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 2.7,
+        "carbs_g": 28.0,
+        "fat_g": 0.3,
+        "fiber_g": 0.4,
+        "sodium_mg": 1
+      },
+      "typical_serving_g": 150,
+      "notes": "Cooked weight"
+    },
+    {
+      "id": "rice_002",
+      "name": "chicken biryani",
+      "aliases": [
+        "murgh biryani",
+        "biryani",
+        "chicken rice biryani"
+      ],
+      "category": "rice",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 7.5,
+        "carbs_g": 14.0,
+        "fat_g": 5.2,
+        "fiber_g": 0.5,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 250,
+      "notes": "Home-cooked style"
+    },
+    {
+      "id": "rice_003",
+      "name": "vegetable biryani",
+      "aliases": [
+        "veg biryani",
+        "subzi biryani",
+        "mixed veg biryani"
+      ],
+      "category": "rice",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 3.0,
+        "carbs_g": 18.0,
+        "fat_g": 4.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "rice_004",
+      "name": "mutton biryani",
+      "aliases": [
+        "lamb biryani",
+        "gosht biryani"
+      ],
+      "category": "rice",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 148,
+        "protein_g": 9.0,
+        "carbs_g": 13.5,
+        "fat_g": 6.5,
+        "fiber_g": 0.4,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "rice_005",
+      "name": "egg biryani",
+      "aliases": [
+        "anda biryani"
+      ],
+      "category": "rice",
+      "region": "hyderabadi",
+      "per_100g": {
+        "calories": 135,
+        "protein_g": 7.0,
+        "carbs_g": 15.0,
+        "fat_g": 5.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 260
+      },
+      "typical_serving_g": 220
+    },
+    {
+      "id": "rice_006",
+      "name": "jeera rice",
+      "aliases": [
+        "cumin rice",
+        "zeera rice"
+      ],
+      "category": "rice",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 135,
+        "protein_g": 2.5,
+        "carbs_g": 27.5,
+        "fat_g": 1.5,
+        "fiber_g": 0.3,
+        "sodium_mg": 80
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "rice_007",
+      "name": "vegetable pulao",
+      "aliases": [
+        "pulao",
+        "pilaf",
+        "veg pulao"
+      ],
+      "category": "rice",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 3.0,
+        "carbs_g": 22.0,
+        "fat_g": 3.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "rice_008",
+      "name": "khichdi",
+      "aliases": [
+        "dal khichdi",
+        "khichri",
+        "kitchari"
+      ],
+      "category": "rice",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 90,
+        "protein_g": 4.0,
+        "carbs_g": 15.0,
+        "fat_g": 2.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 120
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "rice_009",
+      "name": "curd rice",
+      "aliases": [
+        "thayir sadam",
+        "yogurt rice",
+        "dahi chawal"
+      ],
+      "category": "rice",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 100,
+        "protein_g": 3.5,
+        "carbs_g": 16.0,
+        "fat_g": 2.5,
+        "fiber_g": 0.3,
+        "sodium_mg": 130
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "rice_010",
+      "name": "lemon rice",
+      "aliases": [
+        "chitranna",
+        "nimmakaya annam"
+      ],
+      "category": "rice",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 2.5,
+        "carbs_g": 24.0,
+        "fat_g": 3.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "bread_001",
+      "name": "roti",
+      "aliases": [
+        "chapati",
+        "phulka",
+        "wheat roti",
+        "whole wheat roti"
+      ],
+      "category": "bread",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 240,
+        "protein_g": 8.0,
+        "carbs_g": 44.0,
+        "fat_g": 4.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 60,
+      "notes": "One medium roti ~60g"
+    },
+    {
+      "id": "bread_002",
+      "name": "plain paratha",
+      "aliases": [
+        "paratha",
+        "lachha paratha",
+        "layered paratha"
+      ],
+      "category": "bread",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 310,
+        "protein_g": 8.0,
+        "carbs_g": 44.0,
+        "fat_g": 11.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 240
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "bread_003",
+      "name": "aloo paratha",
+      "aliases": [
+        "potato paratha",
+        "stuffed paratha"
+      ],
+      "category": "bread",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 280,
+        "protein_g": 7.0,
+        "carbs_g": 41.0,
+        "fat_g": 9.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 260
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "bread_004",
+      "name": "naan",
+      "aliases": [
+        "nan",
+        "garlic naan",
+        "plain naan",
+        "butter naan"
+      ],
+      "category": "bread",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 290,
+        "protein_g": 9.0,
+        "carbs_g": 50.0,
+        "fat_g": 5.5,
+        "fiber_g": 2.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "bread_005",
+      "name": "puri",
+      "aliases": [
+        "poori",
+        "deep fried bread"
+      ],
+      "category": "bread",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 380,
+        "protein_g": 8.0,
+        "carbs_g": 43.0,
+        "fat_g": 18.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 40,
+      "notes": "One medium puri ~40g"
+    },
+    {
+      "id": "bread_006",
+      "name": "bhatura",
+      "aliases": [
+        "bhatoora",
+        "chole bhatura"
+      ],
+      "category": "bread",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 350,
+        "protein_g": 8.0,
+        "carbs_g": 40.0,
+        "fat_g": 17.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "bread_007",
+      "name": "kulcha",
+      "aliases": [
+        "amritsari kulcha",
+        "stuffed kulcha"
+      ],
+      "category": "bread",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 280,
+        "protein_g": 8.0,
+        "carbs_g": 50.0,
+        "fat_g": 5.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "bread_008",
+      "name": "missi roti",
+      "aliases": [
+        "besan roti",
+        "gram flour roti"
+      ],
+      "category": "bread",
+      "region": "rajasthani",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 10.0,
+        "carbs_g": 40.0,
+        "fat_g": 6.5,
+        "fiber_g": 4.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 70
+    },
+    {
+      "id": "bread_009",
+      "name": "makki ki roti",
+      "aliases": [
+        "corn roti",
+        "maize roti"
+      ],
+      "category": "bread",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 250,
+        "protein_g": 6.0,
+        "carbs_g": 45.0,
+        "fat_g": 4.5,
+        "fiber_g": 3.5,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "bread_010",
+      "name": "roomali roti",
+      "aliases": [
+        "rumali roti",
+        "handkerchief bread"
+      ],
+      "category": "bread",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 260,
+        "protein_g": 8.5,
+        "carbs_g": 48.0,
+        "fat_g": 3.5,
+        "fiber_g": 1.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "bread_011",
+      "name": "tandoori roti",
+      "aliases": [
+        "tandoor roti",
+        "clay oven roti"
+      ],
+      "category": "bread",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 250,
+        "protein_g": 9.0,
+        "carbs_g": 46.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "bread_012",
+      "name": "methi paratha",
+      "aliases": [
+        "fenugreek paratha"
+      ],
+      "category": "bread",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 295,
+        "protein_g": 8.5,
+        "carbs_g": 41.0,
+        "fat_g": 10.0,
+        "fiber_g": 3.5,
+        "sodium_mg": 230
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "dal_001",
+      "name": "dal tadka",
+      "aliases": [
+        "tarka dal",
+        "yellow dal",
+        "dal fry tadka"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 90,
+        "protein_g": 5.0,
+        "carbs_g": 12.0,
+        "fat_g": 3.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 210
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_002",
+      "name": "dal makhani",
+      "aliases": [
+        "black dal makhani",
+        "maa ki dal",
+        "creamy dal"
+      ],
+      "category": "dal",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 6.0,
+        "carbs_g": 12.0,
+        "fat_g": 6.0,
+        "fiber_g": 3.5,
+        "sodium_mg": 260
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_003",
+      "name": "dal fry",
+      "aliases": [
+        "fried dal",
+        "chana dal fry"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 95,
+        "protein_g": 5.0,
+        "carbs_g": 12.5,
+        "fat_g": 3.5,
+        "fiber_g": 3.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_004",
+      "name": "moong dal",
+      "aliases": [
+        "green moong dal",
+        "mung dal",
+        "moong dal curry"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 85,
+        "protein_g": 6.0,
+        "carbs_g": 11.0,
+        "fat_g": 2.5,
+        "fiber_g": 3.0,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_005",
+      "name": "chana dal",
+      "aliases": [
+        "split chickpea dal",
+        "bengal gram dal"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 110,
+        "protein_g": 6.5,
+        "carbs_g": 14.5,
+        "fat_g": 3.5,
+        "fiber_g": 4.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "dal_006",
+      "name": "masoor dal",
+      "aliases": [
+        "red lentil dal",
+        "split red lentil"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 88,
+        "protein_g": 5.5,
+        "carbs_g": 12.0,
+        "fat_g": 2.5,
+        "fiber_g": 3.5,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_007",
+      "name": "arhar dal",
+      "aliases": [
+        "toor dal",
+        "tuvar dal",
+        "pigeon pea dal"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 92,
+        "protein_g": 5.5,
+        "carbs_g": 13.0,
+        "fat_g": 2.5,
+        "fiber_g": 3.5,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_008",
+      "name": "urad dal",
+      "aliases": [
+        "black gram dal",
+        "whole urad"
+      ],
+      "category": "dal",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 105,
+        "protein_g": 7.0,
+        "carbs_g": 12.0,
+        "fat_g": 3.0,
+        "fiber_g": 4.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "dal_009",
+      "name": "rajma",
+      "aliases": [
+        "kidney bean curry",
+        "rajma masala",
+        "rajma chawal"
+      ],
+      "category": "dal",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 7.0,
+        "carbs_g": 16.0,
+        "fat_g": 2.5,
+        "fiber_g": 5.0,
+        "sodium_mg": 230
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_010",
+      "name": "chole",
+      "aliases": [
+        "chana masala",
+        "chickpea curry",
+        "chole masala",
+        "kabuli chana"
+      ],
+      "category": "dal",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 7.0,
+        "carbs_g": 16.5,
+        "fat_g": 4.0,
+        "fiber_g": 5.0,
+        "sodium_mg": 250
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_011",
+      "name": "sambar",
+      "aliases": [
+        "south indian sambar",
+        "tamarind lentil soup",
+        "vegetable sambar"
+      ],
+      "category": "dal",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 3.0,
+        "carbs_g": 8.5,
+        "fat_g": 2.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dal_012",
+      "name": "rasam",
+      "aliases": [
+        "pepper rasam",
+        "tamarind rasam",
+        "tomato rasam"
+      ],
+      "category": "dal",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 25,
+        "protein_g": 0.5,
+        "carbs_g": 4.0,
+        "fat_g": 0.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_001",
+      "name": "butter chicken",
+      "aliases": [
+        "murgh makhani",
+        "chicken makhani",
+        "chicken in butter sauce"
+      ],
+      "category": "chicken",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 12.0,
+        "carbs_g": 8.0,
+        "fat_g": 9.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_002",
+      "name": "chicken tikka masala",
+      "aliases": [
+        "chicken tikka gravy",
+        "tikka masala"
+      ],
+      "category": "chicken",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 160,
+        "protein_g": 14.0,
+        "carbs_g": 7.0,
+        "fat_g": 9.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 370
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_003",
+      "name": "tandoori chicken",
+      "aliases": [
+        "clay oven chicken",
+        "tandoor chicken",
+        "half chicken"
+      ],
+      "category": "chicken",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 22.0,
+        "carbs_g": 4.0,
+        "fat_g": 8.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 320
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_004",
+      "name": "chicken curry",
+      "aliases": [
+        "chicken gravy",
+        "murgh curry",
+        "home style chicken"
+      ],
+      "category": "chicken",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 145,
+        "protein_g": 14.0,
+        "carbs_g": 5.0,
+        "fat_g": 8.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 290
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_005",
+      "name": "chicken tikka",
+      "aliases": [
+        "grilled chicken tikka",
+        "boneless chicken tikka"
+      ],
+      "category": "chicken",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 20.0,
+        "carbs_g": 3.0,
+        "fat_g": 8.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "chicken_006",
+      "name": "chicken korma",
+      "aliases": [
+        "white chicken korma",
+        "mughlai chicken korma"
+      ],
+      "category": "chicken",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 160,
+        "protein_g": 13.0,
+        "carbs_g": 7.0,
+        "fat_g": 10.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "chicken_007",
+      "name": "chicken keema",
+      "aliases": [
+        "minced chicken",
+        "chicken mince curry"
+      ],
+      "category": "chicken",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 15.0,
+        "carbs_g": 4.0,
+        "fat_g": 9.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 290
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "chicken_008",
+      "name": "chicken 65",
+      "aliases": [
+        "deep fried chicken",
+        "spicy chicken 65"
+      ],
+      "category": "chicken",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 215,
+        "protein_g": 18.0,
+        "carbs_g": 8.0,
+        "fat_g": 12.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 400
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "chicken_009",
+      "name": "chicken biryani",
+      "aliases": [
+        "murgh biryani"
+      ],
+      "category": "chicken",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 7.5,
+        "carbs_g": 14.0,
+        "fat_g": 5.2,
+        "fiber_g": 0.5,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "chicken_010",
+      "name": "chicken lollipop",
+      "aliases": [
+        "chicken lollypop",
+        "fried chicken wings"
+      ],
+      "category": "chicken",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 230,
+        "protein_g": 16.0,
+        "carbs_g": 10.0,
+        "fat_g": 14.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 450
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "mutton_001",
+      "name": "mutton curry",
+      "aliases": [
+        "lamb curry",
+        "gosht curry",
+        "sheep curry"
+      ],
+      "category": "mutton",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 15.0,
+        "carbs_g": 4.5,
+        "fat_g": 10.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 310
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "mutton_002",
+      "name": "rogan josh",
+      "aliases": [
+        "kashmiri lamb curry",
+        "rogan josh curry"
+      ],
+      "category": "mutton",
+      "region": "kashmiri",
+      "per_100g": {
+        "calories": 170,
+        "protein_g": 15.0,
+        "carbs_g": 5.0,
+        "fat_g": 10.5,
+        "fiber_g": 1.0,
+        "sodium_mg": 290
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "mutton_003",
+      "name": "mutton keema",
+      "aliases": [
+        "lamb mince",
+        "minced mutton",
+        "keema"
+      ],
+      "category": "mutton",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 185,
+        "protein_g": 16.0,
+        "carbs_g": 5.0,
+        "fat_g": 11.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 310
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "mutton_004",
+      "name": "seekh kebab",
+      "aliases": [
+        "lamb seekh kebab",
+        "minced meat kebab"
+      ],
+      "category": "mutton",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 190,
+        "protein_g": 18.0,
+        "carbs_g": 5.0,
+        "fat_g": 11.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "mutton_005",
+      "name": "nihari",
+      "aliases": [
+        "nalli nihari",
+        "slow cooked lamb"
+      ],
+      "category": "mutton",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 14.0,
+        "carbs_g": 5.5,
+        "fat_g": 11.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "mutton_006",
+      "name": "mutton biryani",
+      "aliases": [
+        "gosht biryani",
+        "lamb biryani"
+      ],
+      "category": "mutton",
+      "region": "hyderabadi",
+      "per_100g": {
+        "calories": 148,
+        "protein_g": 9.0,
+        "carbs_g": 13.5,
+        "fat_g": 6.5,
+        "fiber_g": 0.4,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "paneer_001",
+      "name": "paneer",
+      "aliases": [
+        "cottage cheese",
+        "fresh paneer",
+        "raw paneer"
+      ],
+      "category": "paneer",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 18.0,
+        "carbs_g": 4.0,
+        "fat_g": 20.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "paneer_002",
+      "name": "paneer tikka",
+      "aliases": [
+        "grilled paneer tikka",
+        "paneer tikka starter"
+      ],
+      "category": "paneer",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 215,
+        "protein_g": 16.0,
+        "carbs_g": 7.0,
+        "fat_g": 14.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 360
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "paneer_003",
+      "name": "paneer butter masala",
+      "aliases": [
+        "paneer in butter sauce",
+        "paneer makhani"
+      ],
+      "category": "paneer",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 10.0,
+        "carbs_g": 8.0,
+        "fat_g": 11.5,
+        "fiber_g": 1.0,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "paneer_004",
+      "name": "palak paneer",
+      "aliases": [
+        "spinach paneer",
+        "saag paneer",
+        "palak cheese"
+      ],
+      "category": "paneer",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 140,
+        "protein_g": 8.0,
+        "carbs_g": 6.0,
+        "fat_g": 10.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "paneer_005",
+      "name": "kadai paneer",
+      "aliases": [
+        "wok paneer",
+        "karahi paneer"
+      ],
+      "category": "paneer",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 12.0,
+        "carbs_g": 7.0,
+        "fat_g": 12.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "paneer_006",
+      "name": "matar paneer",
+      "aliases": [
+        "peas and paneer",
+        "green peas paneer"
+      ],
+      "category": "paneer",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 9.0,
+        "carbs_g": 9.0,
+        "fat_g": 10.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 290
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "paneer_007",
+      "name": "shahi paneer",
+      "aliases": [
+        "royal paneer",
+        "cream paneer curry"
+      ],
+      "category": "paneer",
+      "region": "mughlai",
+      "per_100g": {
+        "calories": 185,
+        "protein_g": 11.0,
+        "carbs_g": 8.0,
+        "fat_g": 13.5,
+        "fiber_g": 1.0,
+        "sodium_mg": 310
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "paneer_008",
+      "name": "paneer bhurji",
+      "aliases": [
+        "scrambled paneer",
+        "paneer bhurji sabzi"
+      ],
+      "category": "paneer",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 180,
+        "protein_g": 13.0,
+        "carbs_g": 6.0,
+        "fat_g": 12.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_001",
+      "name": "aloo gobi",
+      "aliases": [
+        "potato cauliflower curry",
+        "potato cabbage stir fry"
+      ],
+      "category": "vegetable",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 90,
+        "protein_g": 2.5,
+        "carbs_g": 12.5,
+        "fat_g": 4.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "veg_002",
+      "name": "baingan bharta",
+      "aliases": [
+        "smoked eggplant",
+        "brinjal bharta",
+        "roasted aubergine"
+      ],
+      "category": "vegetable",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 80,
+        "protein_g": 2.0,
+        "carbs_g": 8.5,
+        "fat_g": 4.5,
+        "fiber_g": 2.5,
+        "sodium_mg": 210
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_003",
+      "name": "aloo matar",
+      "aliases": [
+        "potato peas curry",
+        "green peas potato"
+      ],
+      "category": "vegetable",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 95,
+        "protein_g": 3.0,
+        "carbs_g": 13.0,
+        "fat_g": 4.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "veg_004",
+      "name": "mixed vegetable curry",
+      "aliases": [
+        "mixed veg",
+        "sabzi",
+        "vegetable curry"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 75,
+        "protein_g": 2.0,
+        "carbs_g": 8.0,
+        "fat_g": 4.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "veg_005",
+      "name": "bhindi masala",
+      "aliases": [
+        "okra masala",
+        "ladies finger curry",
+        "bhindi sabzi"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 80,
+        "protein_g": 2.0,
+        "carbs_g": 8.0,
+        "fat_g": 4.5,
+        "fiber_g": 3.0,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_006",
+      "name": "sarson ka saag",
+      "aliases": [
+        "mustard greens curry",
+        "saag",
+        "mustard leaf curry"
+      ],
+      "category": "vegetable",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 70,
+        "protein_g": 4.0,
+        "carbs_g": 6.0,
+        "fat_g": 3.5,
+        "fiber_g": 3.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "veg_007",
+      "name": "aloo sabzi",
+      "aliases": [
+        "potato sabzi",
+        "spiced potatoes",
+        "jeera aloo"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 2.0,
+        "carbs_g": 17.0,
+        "fat_g": 4.5,
+        "fiber_g": 1.5,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_008",
+      "name": "karela sabzi",
+      "aliases": [
+        "bitter gourd curry",
+        "bitter melon stir fry"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 1.5,
+        "carbs_g": 6.0,
+        "fat_g": 3.5,
+        "fiber_g": 2.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_009",
+      "name": "lauki sabzi",
+      "aliases": [
+        "bottle gourd curry",
+        "ghiya sabzi",
+        "doodhi"
+      ],
+      "category": "vegetable",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 45,
+        "protein_g": 1.5,
+        "carbs_g": 5.0,
+        "fat_g": 2.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 150
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "veg_010",
+      "name": "pav bhaji",
+      "aliases": [
+        "mumbai pav bhaji",
+        "spiced vegetable mash"
+      ],
+      "category": "vegetable",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 3.5,
+        "carbs_g": 18.0,
+        "fat_g": 5.5,
+        "fiber_g": 3.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_001",
+      "name": "idli",
+      "aliases": [
+        "steamed rice cake",
+        "soft idli",
+        "plain idli"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 2.0,
+        "carbs_g": 11.5,
+        "fat_g": 0.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 150
+      },
+      "typical_serving_g": 80,
+      "notes": "One standard idli ~40g"
+    },
+    {
+      "id": "south_002",
+      "name": "plain dosa",
+      "aliases": [
+        "dosa",
+        "crispy dosa",
+        "paper dosa"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 135,
+        "protein_g": 3.0,
+        "carbs_g": 24.0,
+        "fat_g": 3.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "south_003",
+      "name": "masala dosa",
+      "aliases": [
+        "potato dosa",
+        "stuffed dosa",
+        "masala dose"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 145,
+        "protein_g": 4.0,
+        "carbs_g": 24.0,
+        "fat_g": 4.5,
+        "fiber_g": 1.5,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "south_004",
+      "name": "medu vada",
+      "aliases": [
+        "vada",
+        "urad vada",
+        "donut shaped vada"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 250,
+        "protein_g": 6.0,
+        "carbs_g": 23.0,
+        "fat_g": 15.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 60,
+      "notes": "One vada ~50-60g"
+    },
+    {
+      "id": "south_005",
+      "name": "uttapam",
+      "aliases": [
+        "oothappam",
+        "thick dosa with toppings",
+        "vegetable uttapam"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 3.5,
+        "carbs_g": 18.5,
+        "fat_g": 4.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 240
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "south_006",
+      "name": "ven pongal",
+      "aliases": [
+        "pongal",
+        "rice lentil khichdi",
+        "khara pongal"
+      ],
+      "category": "south_indian",
+      "region": "tamil_nadu",
+      "per_100g": {
+        "calories": 110,
+        "protein_g": 4.0,
+        "carbs_g": 18.0,
+        "fat_g": 3.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_007",
+      "name": "appam",
+      "aliases": [
+        "hoppers",
+        "bowl shaped rice crepe",
+        "aapam"
+      ],
+      "category": "south_indian",
+      "region": "kerala",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 2.5,
+        "carbs_g": 24.0,
+        "fat_g": 2.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 150
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "south_008",
+      "name": "idiyappam",
+      "aliases": [
+        "string hoppers",
+        "rice noodle hoppers",
+        "nool puttu"
+      ],
+      "category": "south_indian",
+      "region": "kerala",
+      "per_100g": {
+        "calories": 110,
+        "protein_g": 2.0,
+        "carbs_g": 23.0,
+        "fat_g": 0.5,
+        "fiber_g": 0.3,
+        "sodium_mg": 100
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "south_009",
+      "name": "pesarattu",
+      "aliases": [
+        "moong dosa",
+        "green moong crepe"
+      ],
+      "category": "south_indian",
+      "region": "andhra",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 7.0,
+        "carbs_g": 18.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "south_010",
+      "name": "coconut chutney",
+      "aliases": [
+        "nariyal chutney",
+        "thengai chutney"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 2.0,
+        "carbs_g": 8.0,
+        "fat_g": 10.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "south_011",
+      "name": "fish curry",
+      "aliases": [
+        "kerala fish curry",
+        "meen curry",
+        "fish gravy"
+      ],
+      "category": "seafood",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 14.0,
+        "carbs_g": 4.0,
+        "fat_g": 6.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_012",
+      "name": "prawn curry",
+      "aliases": [
+        "shrimp curry",
+        "chingri curry",
+        "jhinga curry"
+      ],
+      "category": "seafood",
+      "region": "coastal",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 14.0,
+        "carbs_g": 4.0,
+        "fat_g": 7.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 400
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_013",
+      "name": "chettinad chicken curry",
+      "aliases": [
+        "chettinad chicken",
+        "spicy chicken chettinad"
+      ],
+      "category": "chicken",
+      "region": "tamil_nadu",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 15.0,
+        "carbs_g": 5.5,
+        "fat_g": 10.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_014",
+      "name": "avial",
+      "aliases": [
+        "avial curry",
+        "mixed vegetable coconut curry"
+      ],
+      "category": "vegetable",
+      "region": "kerala",
+      "per_100g": {
+        "calories": 95,
+        "protein_g": 2.5,
+        "carbs_g": 10.0,
+        "fat_g": 5.5,
+        "fiber_g": 2.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "south_015",
+      "name": "bisibele bath",
+      "aliases": [
+        "bisi bele bath",
+        "rice lentil vegetable dish"
+      ],
+      "category": "rice",
+      "region": "karnataka",
+      "per_100g": {
+        "calories": 105,
+        "protein_g": 4.0,
+        "carbs_g": 16.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "snack_001",
+      "name": "samosa",
+      "aliases": [
+        "veg samosa",
+        "fried samosa",
+        "aloo samosa"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 255,
+        "protein_g": 5.0,
+        "carbs_g": 32.0,
+        "fat_g": 12.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 80,
+      "notes": "One medium samosa ~80g"
+    },
+    {
+      "id": "snack_002",
+      "name": "onion pakora",
+      "aliases": [
+        "onion bhaji",
+        "pakora",
+        "pyaaz pakora",
+        "fritters"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 235,
+        "protein_g": 5.0,
+        "carbs_g": 28.0,
+        "fat_g": 12.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "snack_003",
+      "name": "dhokla",
+      "aliases": [
+        "besan dhokla",
+        "khaman dhokla",
+        "steamed gram cake"
+      ],
+      "category": "snack",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 5.0,
+        "carbs_g": 20.0,
+        "fat_g": 3.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "snack_004",
+      "name": "poha",
+      "aliases": [
+        "flattened rice",
+        "kanda poha",
+        "aloo poha",
+        "beaten rice"
+      ],
+      "category": "breakfast",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 110,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 3.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "snack_005",
+      "name": "upma",
+      "aliases": [
+        "semolina upma",
+        "suji upma",
+        "rava upma"
+      ],
+      "category": "breakfast",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 4.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 230
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "snack_006",
+      "name": "vada pav",
+      "aliases": [
+        "aloo vada pav",
+        "mumbai burger",
+        "batata vada pav"
+      ],
+      "category": "snack",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 260,
+        "protein_g": 7.0,
+        "carbs_g": 36.0,
+        "fat_g": 10.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 420
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "snack_007",
+      "name": "aloo tikki",
+      "aliases": [
+        "potato cutlet",
+        "potato tikki",
+        "aloo cutlet"
+      ],
+      "category": "snack",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 200,
+        "protein_g": 4.0,
+        "carbs_g": 28.0,
+        "fat_g": 8.5,
+        "fiber_g": 2.0,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "snack_008",
+      "name": "bhel puri",
+      "aliases": [
+        "bhel",
+        "puffed rice snack",
+        "mumbai bhel"
+      ],
+      "category": "snack",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 215,
+        "protein_g": 6.0,
+        "carbs_g": 35.0,
+        "fat_g": 6.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "snack_009",
+      "name": "pani puri",
+      "aliases": [
+        "golgappa",
+        "puchka",
+        "crispy puri"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 300,
+        "protein_g": 6.0,
+        "carbs_g": 42.0,
+        "fat_g": 12.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 450
+      },
+      "typical_serving_g": 100,
+      "notes": "Including filling and water"
+    },
+    {
+      "id": "snack_010",
+      "name": "kachori",
+      "aliases": [
+        "dal kachori",
+        "fried stuffed pastry",
+        "raj kachori"
+      ],
+      "category": "snack",
+      "region": "rajasthani",
+      "per_100g": {
+        "calories": 340,
+        "protein_g": 7.0,
+        "carbs_g": 40.0,
+        "fat_g": 16.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "snack_011",
+      "name": "chakli",
+      "aliases": [
+        "murukku chakli",
+        "fried rice spirals"
+      ],
+      "category": "snack",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 480,
+        "protein_g": 8.0,
+        "carbs_g": 53.0,
+        "fat_g": 26.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_012",
+      "name": "murukku",
+      "aliases": [
+        "rice chakli",
+        "fried rice snack",
+        "chekkalu"
+      ],
+      "category": "snack",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 510,
+        "protein_g": 8.0,
+        "carbs_g": 55.0,
+        "fat_g": 28.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_013",
+      "name": "sev",
+      "aliases": [
+        "besan sev",
+        "fried gram flour noodles",
+        "nylon sev"
+      ],
+      "category": "snack",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 460,
+        "protein_g": 11.0,
+        "carbs_g": 55.0,
+        "fat_g": 22.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_014",
+      "name": "masala peanuts",
+      "aliases": [
+        "spiced peanuts",
+        "fried peanuts",
+        "sing bhajia"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 520,
+        "protein_g": 22.0,
+        "carbs_g": 32.0,
+        "fat_g": 35.0,
+        "fiber_g": 7.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_015",
+      "name": "dahi vada",
+      "aliases": [
+        "dahi bhalla",
+        "lentil dumplings in yogurt",
+        "curd vada"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 140,
+        "protein_g": 6.0,
+        "carbs_g": 18.0,
+        "fat_g": 5.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "sweet_001",
+      "name": "gulab jamun",
+      "aliases": [
+        "gulabjamun",
+        "fried milk balls",
+        "rasgulla variant"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 320,
+        "protein_g": 5.0,
+        "carbs_g": 52.0,
+        "fat_g": 11.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 80
+      },
+      "typical_serving_g": 80,
+      "notes": "2 pieces ~80g"
+    },
+    {
+      "id": "sweet_002",
+      "name": "rasgulla",
+      "aliases": [
+        "rasogolla",
+        "white rasgulla",
+        "sponge rasgulla"
+      ],
+      "category": "dessert",
+      "region": "bengali",
+      "per_100g": {
+        "calories": 215,
+        "protein_g": 5.0,
+        "carbs_g": 38.0,
+        "fat_g": 5.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 80,
+      "notes": "One piece ~40g"
+    },
+    {
+      "id": "sweet_003",
+      "name": "sooji halwa",
+      "aliases": [
+        "semolina halwa",
+        "suji halwa",
+        "rava sheera"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 4.0,
+        "carbs_g": 38.0,
+        "fat_g": 11.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 60
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "sweet_004",
+      "name": "gajar halwa",
+      "aliases": [
+        "carrot halwa",
+        "gajar ka halwa",
+        "carrot pudding"
+      ],
+      "category": "dessert",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 220,
+        "protein_g": 4.0,
+        "carbs_g": 32.0,
+        "fat_g": 9.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 50
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "sweet_005",
+      "name": "kheer",
+      "aliases": [
+        "rice kheer",
+        "payasam",
+        "chawal ki kheer",
+        "rice pudding"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 5.5,
+        "fiber_g": 0.2,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "sweet_006",
+      "name": "besan ladoo",
+      "aliases": [
+        "gram flour ladoo",
+        "besan ke laddu"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 385,
+        "protein_g": 7.0,
+        "carbs_g": 51.0,
+        "fat_g": 17.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 20
+      },
+      "typical_serving_g": 40,
+      "notes": "One ladoo ~40g"
+    },
+    {
+      "id": "sweet_007",
+      "name": "motichoor ladoo",
+      "aliases": [
+        "boondi ladoo",
+        "laddu",
+        "motichur"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 375,
+        "protein_g": 6.0,
+        "carbs_g": 60.0,
+        "fat_g": 12.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "sweet_008",
+      "name": "barfi",
+      "aliases": [
+        "burfi",
+        "milk barfi",
+        "khoya barfi",
+        "cashew barfi"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 340,
+        "protein_g": 8.0,
+        "carbs_g": 50.0,
+        "fat_g": 13.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "sweet_009",
+      "name": "jalebi",
+      "aliases": [
+        "crispy jalebi",
+        "imarti",
+        "funnel cake Indian"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 380,
+        "protein_g": 2.0,
+        "carbs_g": 66.0,
+        "fat_g": 12.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "sweet_010",
+      "name": "ras malai",
+      "aliases": [
+        "rasmalai",
+        "milk dumplings in cream",
+        "chhena in milk"
+      ],
+      "category": "dessert",
+      "region": "bengali",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 7.0,
+        "carbs_g": 18.0,
+        "fat_g": 8.0,
+        "fiber_g": 0.2,
+        "sodium_mg": 50
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "sweet_011",
+      "name": "mysore pak",
+      "aliases": [
+        "besan sweet",
+        "karnataka sweet",
+        "mysore pak sweet"
+      ],
+      "category": "dessert",
+      "region": "karnataka",
+      "per_100g": {
+        "calories": 480,
+        "protein_g": 6.0,
+        "carbs_g": 50.0,
+        "fat_g": 28.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 40
+    },
+    {
+      "id": "sweet_012",
+      "name": "peda",
+      "aliases": [
+        "milk peda",
+        "khoya peda",
+        "mathura peda"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 360,
+        "protein_g": 7.0,
+        "carbs_g": 58.0,
+        "fat_g": 11.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 40
+    },
+    {
+      "id": "sweet_013",
+      "name": "payasam",
+      "aliases": [
+        "moong dal payasam",
+        "semiya payasam",
+        "vermicelli kheer"
+      ],
+      "category": "dessert",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 150,
+        "protein_g": 4.0,
+        "carbs_g": 23.0,
+        "fat_g": 5.0,
+        "fiber_g": 0.2,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "sweet_014",
+      "name": "chikki",
+      "aliases": [
+        "peanut brittle",
+        "groundnut chikki",
+        "gazak"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 490,
+        "protein_g": 12.0,
+        "carbs_g": 55.0,
+        "fat_g": 26.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 10
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "sweet_015",
+      "name": "haldiram mixture",
+      "aliases": [
+        "namkeen mixture",
+        "dry snack mix",
+        "party mix"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 480,
+        "protein_g": 10.0,
+        "carbs_g": 55.0,
+        "fat_g": 24.0,
+        "fiber_g": 4.0,
+        "sodium_mg": 600
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "bev_001",
+      "name": "masala chai",
+      "aliases": [
+        "chai",
+        "indian tea",
+        "spiced tea",
+        "ginger tea"
+      ],
+      "category": "beverage",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 50,
+        "protein_g": 2.0,
+        "carbs_g": 6.5,
+        "fat_g": 2.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 150,
+      "notes": "Per 150ml cup with milk and sugar"
+    },
+    {
+      "id": "bev_002",
+      "name": "sweet lassi",
+      "aliases": [
+        "lassi",
+        "sweet yogurt drink",
+        "mango lassi base"
+      ],
+      "category": "beverage",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 100,
+        "protein_g": 3.5,
+        "carbs_g": 14.0,
+        "fat_g": 3.5,
+        "fiber_g": 0.0,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_003",
+      "name": "salted lassi",
+      "aliases": [
+        "namkeen lassi",
+        "chaas thick"
+      ],
+      "category": "beverage",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 55,
+        "protein_g": 3.0,
+        "carbs_g": 5.0,
+        "fat_g": 3.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_004",
+      "name": "chaas",
+      "aliases": [
+        "buttermilk",
+        "spiced buttermilk",
+        "mattha",
+        "takra"
+      ],
+      "category": "beverage",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 45,
+        "protein_g": 2.5,
+        "carbs_g": 5.0,
+        "fat_g": 1.5,
+        "fiber_g": 0.0,
+        "sodium_mg": 250
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_005",
+      "name": "mango lassi",
+      "aliases": [
+        "mango yogurt drink",
+        "aam lassi"
+      ],
+      "category": "beverage",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 110,
+        "protein_g": 3.0,
+        "carbs_g": 18.0,
+        "fat_g": 3.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_006",
+      "name": "filter coffee",
+      "aliases": [
+        "south indian coffee",
+        "filter kaapi",
+        "decoction coffee"
+      ],
+      "category": "beverage",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 45,
+        "protein_g": 2.0,
+        "carbs_g": 5.0,
+        "fat_g": 2.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 25
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "bev_007",
+      "name": "coconut water",
+      "aliases": [
+        "nariyal pani",
+        "tender coconut water",
+        "nariyal"
+      ],
+      "category": "beverage",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 19,
+        "protein_g": 0.7,
+        "carbs_g": 4.0,
+        "fat_g": 0.2,
+        "fiber_g": 1.0,
+        "sodium_mg": 105
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_008",
+      "name": "nimbu pani",
+      "aliases": [
+        "lemonade",
+        "lemon water",
+        "shikanji"
+      ],
+      "category": "beverage",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 30,
+        "protein_g": 0.2,
+        "carbs_g": 7.0,
+        "fat_g": 0.1,
+        "fiber_g": 0.2,
+        "sodium_mg": 80
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "bev_009",
+      "name": "thandai",
+      "aliases": [
+        "holi drink",
+        "milk almond drink",
+        "bhaang thandai base"
+      ],
+      "category": "beverage",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 120,
+        "protein_g": 3.5,
+        "carbs_g": 15.0,
+        "fat_g": 5.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "bev_010",
+      "name": "aam panna",
+      "aliases": [
+        "raw mango drink",
+        "green mango cooler",
+        "kairi juice"
+      ],
+      "category": "beverage",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 45,
+        "protein_g": 0.3,
+        "carbs_g": 11.0,
+        "fat_g": 0.1,
+        "fiber_g": 0.3,
+        "sodium_mg": 150
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "dairy_001",
+      "name": "full fat milk",
+      "aliases": [
+        "whole milk",
+        "cow milk",
+        "buffalo milk",
+        "doodh"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 65,
+        "protein_g": 3.2,
+        "carbs_g": 4.7,
+        "fat_g": 3.7,
+        "fiber_g": 0.0,
+        "sodium_mg": 44
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "dairy_002",
+      "name": "curd",
+      "aliases": [
+        "yogurt",
+        "dahi",
+        "plain yogurt",
+        "homemade curd"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 3.5,
+        "carbs_g": 5.0,
+        "fat_g": 3.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 50
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "dairy_003",
+      "name": "ghee",
+      "aliases": [
+        "clarified butter",
+        "desi ghee",
+        "pure ghee"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 900,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 2
+      },
+      "typical_serving_g": 10
+    },
+    {
+      "id": "dairy_004",
+      "name": "cream",
+      "aliases": [
+        "fresh cream",
+        "malai",
+        "whipping cream"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 290,
+        "protein_g": 2.0,
+        "carbs_g": 3.0,
+        "fat_g": 30.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "dairy_005",
+      "name": "khoya",
+      "aliases": [
+        "mawa",
+        "reduced milk solids",
+        "khoa"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 420,
+        "protein_g": 14.0,
+        "carbs_g": 40.0,
+        "fat_g": 24.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 60
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "egg_001",
+      "name": "boiled egg",
+      "aliases": [
+        "hard boiled egg",
+        "soft boiled egg",
+        "anda"
+      ],
+      "category": "egg",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 13.0,
+        "carbs_g": 1.1,
+        "fat_g": 11.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 124
+      },
+      "typical_serving_g": 55,
+      "notes": "One large egg ~55g"
+    },
+    {
+      "id": "egg_002",
+      "name": "egg bhurji",
+      "aliases": [
+        "scrambled eggs Indian",
+        "anda bhurji",
+        "spiced scrambled egg"
+      ],
+      "category": "egg",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 12.0,
+        "carbs_g": 3.0,
+        "fat_g": 12.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 280
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "egg_003",
+      "name": "omelette",
+      "aliases": [
+        "plain omelette",
+        "masala omelette",
+        "anda omelette"
+      ],
+      "category": "egg",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 11.0,
+        "carbs_g": 1.5,
+        "fat_g": 12.0,
+        "fiber_g": 0.2,
+        "sodium_mg": 250
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "egg_004",
+      "name": "egg curry",
+      "aliases": [
+        "anda curry",
+        "egg masala",
+        "anda masala"
+      ],
+      "category": "egg",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 140,
+        "protein_g": 9.0,
+        "carbs_g": 5.0,
+        "fat_g": 9.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 310
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "legume_001",
+      "name": "cooked chickpeas",
+      "aliases": [
+        "kabuli chana cooked",
+        "boiled chickpeas",
+        "garbanzo beans"
+      ],
+      "category": "legume",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 9.0,
+        "carbs_g": 27.0,
+        "fat_g": 2.5,
+        "fiber_g": 7.5,
+        "sodium_mg": 24
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "legume_002",
+      "name": "cooked rajma",
+      "aliases": [
+        "kidney beans cooked",
+        "boiled rajma"
+      ],
+      "category": "legume",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 9.0,
+        "carbs_g": 22.0,
+        "fat_g": 0.5,
+        "fiber_g": 6.0,
+        "sodium_mg": 24
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "legume_003",
+      "name": "cooked masoor lentils",
+      "aliases": [
+        "red lentils cooked",
+        "boiled masoor"
+      ],
+      "category": "legume",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 9.0,
+        "carbs_g": 20.0,
+        "fat_g": 0.4,
+        "fiber_g": 4.0,
+        "sodium_mg": 10
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "legume_004",
+      "name": "cooked moong beans",
+      "aliases": [
+        "mung beans cooked",
+        "sprouted moong",
+        "boiled moong"
+      ],
+      "category": "legume",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 105,
+        "protein_g": 7.0,
+        "carbs_g": 19.0,
+        "fat_g": 0.4,
+        "fiber_g": 4.5,
+        "sodium_mg": 15
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "legume_005",
+      "name": "cooked black-eyed peas",
+      "aliases": [
+        "lobia cooked",
+        "chawli",
+        "cowpeas"
+      ],
+      "category": "legume",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 8.0,
+        "carbs_g": 21.0,
+        "fat_g": 0.5,
+        "fiber_g": 5.0,
+        "sodium_mg": 20
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "breakfast_001",
+      "name": "oats porridge",
+      "aliases": [
+        "oatmeal",
+        "rolled oats cooked",
+        "oat daliya"
+      ],
+      "category": "breakfast",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 68,
+        "protein_g": 2.5,
+        "carbs_g": 12.0,
+        "fat_g": 1.5,
+        "fiber_g": 1.5,
+        "sodium_mg": 50
+      },
+      "typical_serving_g": 250,
+      "notes": "Cooked weight"
+    },
+    {
+      "id": "breakfast_002",
+      "name": "cornflakes",
+      "aliases": [
+        "kelloggs cornflakes",
+        "cereal",
+        "breakfast cereal"
+      ],
+      "category": "breakfast",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 357,
+        "protein_g": 7.0,
+        "carbs_g": 79.0,
+        "fat_g": 1.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 500
+      },
+      "typical_serving_g": 40,
+      "notes": "Dry weight; add milk separately"
+    },
+    {
+      "id": "breakfast_003",
+      "name": "white bread",
+      "aliases": [
+        "toast",
+        "bread slice",
+        "sandwich bread"
+      ],
+      "category": "breakfast",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 8.0,
+        "carbs_g": 49.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 490
+      },
+      "typical_serving_g": 30,
+      "notes": "One slice ~30g"
+    },
+    {
+      "id": "breakfast_004",
+      "name": "brown bread",
+      "aliases": [
+        "whole wheat bread",
+        "multigrain bread",
+        "whole grain toast"
+      ],
+      "category": "breakfast",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 243,
+        "protein_g": 9.0,
+        "carbs_g": 43.0,
+        "fat_g": 3.0,
+        "fiber_g": 5.0,
+        "sodium_mg": 450
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "breakfast_005",
+      "name": "peanut butter",
+      "aliases": [
+        "groundnut butter",
+        "pb",
+        "peanut spread"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 588,
+        "protein_g": 25.0,
+        "carbs_g": 20.0,
+        "fat_g": 50.0,
+        "fiber_g": 6.0,
+        "sodium_mg": 450
+      },
+      "typical_serving_g": 32,
+      "notes": "2 tablespoons ~32g"
+    },
+    {
+      "id": "breakfast_006",
+      "name": "banana",
+      "aliases": [
+        "ripe banana",
+        "elaichi banana",
+        "kela",
+        "fruit"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 89,
+        "protein_g": 1.1,
+        "carbs_g": 23.0,
+        "fat_g": 0.3,
+        "fiber_g": 2.6,
+        "sodium_mg": 1
+      },
+      "typical_serving_g": 120,
+      "notes": "One medium banana ~120g"
+    },
+    {
+      "id": "breakfast_007",
+      "name": "apple",
+      "aliases": [
+        "red apple",
+        "green apple",
+        "seb",
+        "fruit"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 52,
+        "protein_g": 0.3,
+        "carbs_g": 14.0,
+        "fat_g": 0.2,
+        "fiber_g": 2.4,
+        "sodium_mg": 1
+      },
+      "typical_serving_g": 150,
+      "notes": "One medium apple ~150g"
+    },
+    {
+      "id": "breakfast_008",
+      "name": "mango",
+      "aliases": [
+        "ripe mango",
+        "alphonso mango",
+        "kesar mango",
+        "aam"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 0.8,
+        "carbs_g": 15.0,
+        "fat_g": 0.4,
+        "fiber_g": 1.6,
+        "sodium_mg": 1
+      },
+      "typical_serving_g": 200,
+      "notes": "One medium mango ~200g"
+    },
+    {
+      "id": "indo_001",
+      "name": "hakka noodles",
+      "aliases": [
+        "veg hakka noodles",
+        "chow mein",
+        "chinese noodles"
+      ],
+      "category": "indo_chinese",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 4.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 450
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "indo_002",
+      "name": "fried rice",
+      "aliases": [
+        "veg fried rice",
+        "chinese fried rice",
+        "restaurant fried rice"
+      ],
+      "category": "indo_chinese",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 145,
+        "protein_g": 3.5,
+        "carbs_g": 25.0,
+        "fat_g": 3.5,
+        "fiber_g": 1.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "indo_003",
+      "name": "gobi manchurian",
+      "aliases": [
+        "cauliflower manchurian",
+        "manchurian gravy"
+      ],
+      "category": "indo_chinese",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 190,
+        "protein_g": 5.0,
+        "carbs_g": 22.0,
+        "fat_g": 9.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 500
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "indo_004",
+      "name": "paneer manchurian",
+      "aliases": [
+        "cottage cheese manchurian",
+        "dry manchurian"
+      ],
+      "category": "indo_chinese",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 220,
+        "protein_g": 12.0,
+        "carbs_g": 15.0,
+        "fat_g": 13.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 480
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "regional_001",
+      "name": "dhokla khandvi",
+      "aliases": [
+        "khandvi",
+        "rolled chickpea rolls",
+        "gujarati khandvi"
+      ],
+      "category": "gujarati",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 5.5,
+        "carbs_g": 15.0,
+        "fat_g": 4.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "regional_002",
+      "name": "undhiyu",
+      "aliases": [
+        "mixed vegetable undhiyu",
+        "gujarati winter dish"
+      ],
+      "category": "gujarati",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 4.0,
+        "carbs_g": 14.0,
+        "fat_g": 6.0,
+        "fiber_g": 4.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "regional_003",
+      "name": "puran poli",
+      "aliases": [
+        "obbattu",
+        "bobbatlu",
+        "sweet flatbread"
+      ],
+      "category": "maharashtrian",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 270,
+        "protein_g": 6.5,
+        "carbs_g": 46.0,
+        "fat_g": 7.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 100
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "regional_004",
+      "name": "misal pav",
+      "aliases": [
+        "misal",
+        "sprouted curry pav"
+      ],
+      "category": "maharashtrian",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 160,
+        "protein_g": 7.0,
+        "carbs_g": 22.0,
+        "fat_g": 6.0,
+        "fiber_g": 4.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "regional_005",
+      "name": "dal baati churma",
+      "aliases": [
+        "baati",
+        "rajasthani baati"
+      ],
+      "category": "rajasthani",
+      "region": "rajasthani",
+      "per_100g": {
+        "calories": 330,
+        "protein_g": 7.0,
+        "carbs_g": 45.0,
+        "fat_g": 14.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "condiment_001",
+      "name": "mango pickle",
+      "aliases": [
+        "aam ka achar",
+        "pickled mango",
+        "mixed pickle"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 90,
+        "protein_g": 1.0,
+        "carbs_g": 8.0,
+        "fat_g": 6.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 2500
+      },
+      "typical_serving_g": 10
+    },
+    {
+      "id": "condiment_002",
+      "name": "tomato ketchup",
+      "aliases": [
+        "ketchup",
+        "tomato sauce",
+        "heinz ketchup"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 100,
+        "protein_g": 1.0,
+        "carbs_g": 24.0,
+        "fat_g": 0.1,
+        "fiber_g": 0.5,
+        "sodium_mg": 900
+      },
+      "typical_serving_g": 15
+    },
+    {
+      "id": "condiment_003",
+      "name": "mint chutney",
+      "aliases": [
+        "hari chutney",
+        "green chutney",
+        "coriander mint chutney"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 2.0,
+        "carbs_g": 8.0,
+        "fat_g": 2.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "condiment_004",
+      "name": "tamarind chutney",
+      "aliases": [
+        "imli chutney",
+        "sweet tamarind sauce",
+        "saunth"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 95,
+        "protein_g": 0.5,
+        "carbs_g": 22.0,
+        "fat_g": 0.3,
+        "fiber_g": 1.5,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 20
+    },
+    {
+      "id": "protein_001",
+      "name": "chicken breast cooked",
+      "aliases": [
+        "grilled chicken breast",
+        "baked chicken",
+        "plain chicken breast"
+      ],
+      "category": "protein",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 165,
+        "protein_g": 31.0,
+        "carbs_g": 0.0,
+        "fat_g": 3.6,
+        "fiber_g": 0.0,
+        "sodium_mg": 74
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "protein_002",
+      "name": "paneer raw",
+      "aliases": [
+        "fresh paneer block",
+        "uncooked paneer"
+      ],
+      "category": "dairy",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 18.0,
+        "carbs_g": 4.0,
+        "fat_g": 20.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 30
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "fruit_004",
+      "name": "orange",
+      "aliases": [
+        "santra",
+        "narangi",
+        "citrus"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 47,
+        "protein_g": 0.9,
+        "carbs_g": 12.0,
+        "fat_g": 0.1,
+        "fiber_g": 2.4,
+        "sodium_mg": 0
+      },
+      "typical_serving_g": 130
+    },
+    {
+      "id": "fruit_005",
+      "name": "papaya",
+      "aliases": [
+        "raw papaya",
+        "ripe papaya",
+        "papita"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 43,
+        "protein_g": 0.5,
+        "carbs_g": 11.0,
+        "fat_g": 0.3,
+        "fiber_g": 1.7,
+        "sodium_mg": 8
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "fruit_006",
+      "name": "guava",
+      "aliases": [
+        "amrood",
+        "peru"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 68,
+        "protein_g": 2.6,
+        "carbs_g": 14.0,
+        "fat_g": 1.0,
+        "fiber_g": 5.4,
+        "sodium_mg": 2
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "fruit_007",
+      "name": "grapes",
+      "aliases": [
+        "angoor",
+        "green grapes",
+        "black grapes"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 69,
+        "protein_g": 0.7,
+        "carbs_g": 18.0,
+        "fat_g": 0.2,
+        "fiber_g": 0.9,
+        "sodium_mg": 2
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "fruit_008",
+      "name": "watermelon",
+      "aliases": [
+        "tarbooz",
+        "summer melon"
+      ],
+      "category": "fruit",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 30,
+        "protein_g": 0.6,
+        "carbs_g": 8.0,
+        "fat_g": 0.2,
+        "fiber_g": 0.4,
+        "sodium_mg": 1
+      },
+      "typical_serving_g": 300
+    },
+    {
+      "id": "veg_011",
+      "name": "spinach",
+      "aliases": [
+        "palak",
+        "baby spinach",
+        "saag leaf"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 23,
+        "protein_g": 2.9,
+        "carbs_g": 3.6,
+        "fat_g": 0.4,
+        "fiber_g": 2.2,
+        "sodium_mg": 79
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "veg_012",
+      "name": "tomato",
+      "aliases": [
+        "tamatar",
+        "fresh tomato"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 18,
+        "protein_g": 0.9,
+        "carbs_g": 4.0,
+        "fat_g": 0.2,
+        "fiber_g": 1.2,
+        "sodium_mg": 5
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "veg_013",
+      "name": "raw onion",
+      "aliases": [
+        "pyaaz",
+        "onion",
+        "sliced onion"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 40,
+        "protein_g": 1.1,
+        "carbs_g": 9.3,
+        "fat_g": 0.1,
+        "fiber_g": 1.7,
+        "sodium_mg": 4
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "veg_014",
+      "name": "boiled potato",
+      "aliases": [
+        "aloo",
+        "steamed potato",
+        "plain potato"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 77,
+        "protein_g": 2.0,
+        "carbs_g": 17.0,
+        "fat_g": 0.1,
+        "fiber_g": 2.2,
+        "sodium_mg": 6
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "veg_015",
+      "name": "cucumber",
+      "aliases": [
+        "kheera",
+        "kakdi",
+        "salad cucumber"
+      ],
+      "category": "vegetable",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 15,
+        "protein_g": 0.7,
+        "carbs_g": 3.6,
+        "fat_g": 0.1,
+        "fiber_g": 0.5,
+        "sodium_mg": 2
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "south_016",
+      "name": "idli with sambar",
+      "aliases": [
+        "idli sambar combo",
+        "2 idli with sambar"
+      ],
+      "category": "south_indian",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 65,
+        "protein_g": 2.5,
+        "carbs_g": 11.0,
+        "fat_g": 1.5,
+        "fiber_g": 1.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 280,
+      "notes": "2 idli + sambar combined"
+    },
+    {
+      "id": "snack_016",
+      "name": "roasted chana",
+      "aliases": [
+        "bhuna chana",
+        "roasted chickpeas",
+        "chana jor garam"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 380,
+        "protein_g": 22.0,
+        "carbs_g": 52.0,
+        "fat_g": 8.0,
+        "fiber_g": 16.0,
+        "sodium_mg": 55
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_017",
+      "name": "khakhra",
+      "aliases": [
+        "crispy roti",
+        "gujarati khakhra",
+        "thin wheat cracker"
+      ],
+      "category": "snack",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 380,
+        "protein_g": 10.0,
+        "carbs_g": 62.0,
+        "fat_g": 9.0,
+        "fiber_g": 4.5,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 40
+    },
+    {
+      "id": "snack_018",
+      "name": "bread pakora",
+      "aliases": [
+        "bread fritter",
+        "fried bread",
+        "bread bajji"
+      ],
+      "category": "snack",
+      "region": "punjabi",
+      "per_100g": {
+        "calories": 290,
+        "protein_g": 7.0,
+        "carbs_g": 34.0,
+        "fat_g": 14.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "snack_019",
+      "name": "masala corn",
+      "aliases": [
+        "spiced corn",
+        "boiled corn chaat",
+        "corn chaat"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 130,
+        "protein_g": 4.0,
+        "carbs_g": 24.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "breakfast_009",
+      "name": "daliya",
+      "aliases": [
+        "broken wheat porridge",
+        "savory daliya",
+        "lapsi"
+      ],
+      "category": "breakfast",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 75,
+        "protein_g": 3.0,
+        "carbs_g": 14.0,
+        "fat_g": 1.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 80
+      },
+      "typical_serving_g": 200,
+      "notes": "Cooked weight"
+    },
+    {
+      "id": "breakfast_010",
+      "name": "besan chilla",
+      "aliases": [
+        "gram flour pancake",
+        "besan cheela",
+        "savory crepe"
+      ],
+      "category": "breakfast",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 185,
+        "protein_g": 9.0,
+        "carbs_g": 22.0,
+        "fat_g": 7.0,
+        "fiber_g": 4.0,
+        "sodium_mg": 260
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "breakfast_011",
+      "name": "moong dal chilla",
+      "aliases": [
+        "moong cheela",
+        "lentil pancake"
+      ],
+      "category": "breakfast",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 10.0,
+        "carbs_g": 18.0,
+        "fat_g": 5.5,
+        "fiber_g": 3.5,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "breakfast_012",
+      "name": "sprouts salad",
+      "aliases": [
+        "mixed sprouts",
+        "boiled sprouts",
+        "moong sprouts"
+      ],
+      "category": "breakfast",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 80,
+        "protein_g": 7.0,
+        "carbs_g": 12.0,
+        "fat_g": 0.5,
+        "fiber_g": 3.5,
+        "sodium_mg": 50
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "rice_011",
+      "name": "tomato rice",
+      "aliases": [
+        "tamatar chawal",
+        "tomato sadam"
+      ],
+      "category": "rice",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 2.5,
+        "carbs_g": 22.5,
+        "fat_g": 3.0,
+        "fiber_g": 1.0,
+        "sodium_mg": 240
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "rice_012",
+      "name": "tamarind rice",
+      "aliases": [
+        "puliyodarai",
+        "pulihora",
+        "tamarind sadam"
+      ],
+      "category": "rice",
+      "region": "south_indian",
+      "per_100g": {
+        "calories": 145,
+        "protein_g": 2.5,
+        "carbs_g": 25.0,
+        "fat_g": 4.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 320
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "chicken_011",
+      "name": "chicken roll",
+      "aliases": [
+        "kathi roll",
+        "frankie",
+        "chicken wrap",
+        "chicken tikka roll"
+      ],
+      "category": "chicken",
+      "region": "kolkata",
+      "per_100g": {
+        "calories": 210,
+        "protein_g": 10.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 360
+      },
+      "typical_serving_g": 180
+    },
+    {
+      "id": "sweet_016",
+      "name": "sandesh",
+      "aliases": [
+        "chenna sandesh",
+        "bengali sweet"
+      ],
+      "category": "dessert",
+      "region": "bengali",
+      "per_100g": {
+        "calories": 265,
+        "protein_g": 10.0,
+        "carbs_g": 36.0,
+        "fat_g": 9.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 40
+      },
+      "typical_serving_g": 50
+    },
+    {
+      "id": "sweet_017",
+      "name": "shrikhand",
+      "aliases": [
+        "sweetened yogurt dessert",
+        "amrakhand"
+      ],
+      "category": "dessert",
+      "region": "gujarati",
+      "per_100g": {
+        "calories": 185,
+        "protein_g": 5.5,
+        "carbs_g": 28.0,
+        "fat_g": 6.5,
+        "fiber_g": 0.0,
+        "sodium_mg": 35
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "dal_013",
+      "name": "panchmel dal",
+      "aliases": [
+        "mixed five lentil dal",
+        "panchmeel dal"
+      ],
+      "category": "dal",
+      "region": "rajasthani",
+      "per_100g": {
+        "calories": 100,
+        "protein_g": 6.0,
+        "carbs_g": 13.0,
+        "fat_g": 3.0,
+        "fiber_g": 4.0,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "condiment_005",
+      "name": "raita",
+      "aliases": [
+        "cucumber raita",
+        "boondi raita",
+        "yogurt dip"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 60,
+        "protein_g": 3.0,
+        "carbs_g": 6.0,
+        "fat_g": 3.0,
+        "fiber_g": 0.3,
+        "sodium_mg": 180
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "condiment_006",
+      "name": "butter",
+      "aliases": [
+        "salted butter",
+        "amul butter",
+        "white butter",
+        "makhan"
+      ],
+      "category": "condiment",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 717,
+        "protein_g": 0.9,
+        "carbs_g": 0.1,
+        "fat_g": 81.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 576
+      },
+      "typical_serving_g": 10
+    },
+    {
+      "id": "bev_011",
+      "name": "sugarcane juice",
+      "aliases": [
+        "ganne ka ras",
+        "fresh juice",
+        "sweet cane juice"
+      ],
+      "category": "beverage",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 55,
+        "protein_g": 0.2,
+        "carbs_g": 14.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 10
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "indo_005",
+      "name": "spring rolls",
+      "aliases": [
+        "veg spring roll",
+        "fried spring roll"
+      ],
+      "category": "indo_chinese",
+      "region": "indo_chinese",
+      "per_100g": {
+        "calories": 240,
+        "protein_g": 5.0,
+        "carbs_g": 28.0,
+        "fat_g": 12.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 100
+    },
+    {
+      "id": "regional_006",
+      "name": "litti chokha",
+      "aliases": [
+        "bihari litti",
+        "baked wheat balls"
+      ],
+      "category": "bihari",
+      "region": "bihar",
+      "per_100g": {
+        "calories": 285,
+        "protein_g": 8.0,
+        "carbs_g": 42.0,
+        "fat_g": 9.5,
+        "fiber_g": 4.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "regional_007",
+      "name": "steamed momos",
+      "aliases": [
+        "veg momos",
+        "chicken momos",
+        "dumplings",
+        "dim sum"
+      ],
+      "category": "north_eastern",
+      "region": "north_eastern",
+      "per_100g": {
+        "calories": 155,
+        "protein_g": 7.0,
+        "carbs_g": 22.0,
+        "fat_g": 4.5,
+        "fiber_g": 1.5,
+        "sodium_mg": 300
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "regional_008",
+      "name": "fish fry",
+      "aliases": [
+        "tandoori fish",
+        "pomfret fry",
+        "fried fish",
+        "masala fish"
+      ],
+      "category": "seafood",
+      "region": "coastal",
+      "per_100g": {
+        "calories": 175,
+        "protein_g": 20.0,
+        "carbs_g": 5.0,
+        "fat_g": 8.5,
+        "fiber_g": 0.5,
+        "sodium_mg": 350
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "regional_009",
+      "name": "puran poli",
+      "aliases": [
+        "obbattu",
+        "bobbatlu",
+        "sweet flatbread"
+      ],
+      "category": "maharashtrian",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 270,
+        "protein_g": 6.5,
+        "carbs_g": 46.0,
+        "fat_g": 7.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 100
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "regional_010",
+      "name": "misal pav",
+      "aliases": [
+        "misal",
+        "sprouted curry pav",
+        "maharashtrian misal"
+      ],
+      "category": "maharashtrian",
+      "region": "maharashtrian",
+      "per_100g": {
+        "calories": 160,
+        "protein_g": 7.0,
+        "carbs_g": 22.0,
+        "fat_g": 6.0,
+        "fiber_g": 4.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 250
+    },
+    {
+      "id": "protein_003",
+      "name": "whey protein shake",
+      "aliases": [
+        "protein shake",
+        "protein powder drink",
+        "protein smoothie"
+      ],
+      "category": "supplement",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 115,
+        "protein_g": 20.0,
+        "carbs_g": 5.0,
+        "fat_g": 2.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 100
+      },
+      "typical_serving_g": 250,
+      "notes": "Mixed 30g powder in 220ml water"
+    },
+    {
+      "id": "snack_020",
+      "name": "mathri",
+      "aliases": [
+        "matri",
+        "fried crackers",
+        "flaky namkeen crackers"
+      ],
+      "category": "snack",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 450,
+        "protein_g": 8.0,
+        "carbs_g": 52.0,
+        "fat_g": 23.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 380
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "snack_021",
+      "name": "dahi vada",
+      "aliases": [
+        "dahi bhalla",
+        "lentil dumplings in yogurt"
+      ],
+      "category": "snack",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 140,
+        "protein_g": 6.0,
+        "carbs_g": 18.0,
+        "fat_g": 5.0,
+        "fiber_g": 1.5,
+        "sodium_mg": 340
+      },
+      "typical_serving_g": 150
+    },
+    {
+      "id": "south_017",
+      "name": "pesarattu",
+      "aliases": [
+        "moong dosa",
+        "green moong crepe"
+      ],
+      "category": "south_indian",
+      "region": "andhra",
+      "per_100g": {
+        "calories": 125,
+        "protein_g": 7.0,
+        "carbs_g": 18.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.5,
+        "sodium_mg": 190
+      },
+      "typical_serving_g": 120
+    },
+    {
+      "id": "sweet_018",
+      "name": "malpua",
+      "aliases": [
+        "sweet pancake",
+        "fried malpua"
+      ],
+      "category": "dessert",
+      "region": "north_indian",
+      "per_100g": {
+        "calories": 330,
+        "protein_g": 5.5,
+        "carbs_g": 50.0,
+        "fat_g": 12.0,
+        "fiber_g": 0.5,
+        "sodium_mg": 70
+      },
+      "typical_serving_g": 80
+    },
+    {
+      "id": "sweet_019",
+      "name": "chikki",
+      "aliases": [
+        "peanut brittle",
+        "groundnut chikki",
+        "gazak"
+      ],
+      "category": "dessert",
+      "region": "pan_indian",
+      "per_100g": {
+        "calories": 490,
+        "protein_g": 12.0,
+        "carbs_g": 55.0,
+        "fat_g": 26.0,
+        "fiber_g": 3.0,
+        "sodium_mg": 10
+      },
+      "typical_serving_g": 30
+    },
+    {
+      "id": "south_018",
+      "name": "bisibele bath",
+      "aliases": [
+        "bisi bele bath",
+        "rice lentil vegetable dish"
+      ],
+      "category": "rice",
+      "region": "karnataka",
+      "per_100g": {
+        "calories": 105,
+        "protein_g": 4.0,
+        "carbs_g": 16.0,
+        "fat_g": 3.0,
+        "fiber_g": 2.0,
+        "sodium_mg": 220
+      },
+      "typical_serving_g": 200
+    },
+    {
+      "id": "south_019",
+      "name": "avial",
+      "aliases": [
+        "avial curry",
+        "mixed veg coconut curry"
+      ],
+      "category": "vegetable",
+      "region": "kerala",
+      "per_100g": {
+        "calories": 95,
+        "protein_g": 2.5,
+        "carbs_g": 10.0,
+        "fat_g": 5.5,
+        "fiber_g": 2.5,
+        "sodium_mg": 200
+      },
+      "typical_serving_g": 150
+    }
+  ]
+}
